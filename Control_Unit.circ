@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="Control_Unit"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="Control_Unit">
+    <a name="appearance" val="custom"/>
+    <a name="circuit" val="Control_Unit"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="clabelup" val="west"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="128"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="134">Opcode</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="59"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">RegDst</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="79"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="84">ALUOp1</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="99"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="104">ALUOp0</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="119"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="124">ALUsrc</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="139"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="144">MEM_Read</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="159"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="164">MEM_Write</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="179"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="184">Reg_Write</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="199"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="204">MEM_to_Reg</text>
+      <rect fill="#ffffff" height="20" stroke="none" width="200" x="60" y="210"/>
+      <rect fill="none" height="180" stroke="#ffffff" stroke-width="2" width="200" x="60" y="50"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="224">Control_Unit</text>
+      <circ-anchor facing="east" x="270" y="60"/>
+      <circ-port dir="in" pin="120,550" x="50" y="130"/>
+      <circ-port dir="out" pin="1060,550" x="270" y="200"/>
+      <circ-port dir="out" pin="460,550" x="270" y="60"/>
+      <circ-port dir="out" pin="530,550" x="270" y="80"/>
+      <circ-port dir="out" pin="600,550" x="270" y="100"/>
+      <circ-port dir="out" pin="680,550" x="270" y="120"/>
+      <circ-port dir="out" pin="770,550" x="270" y="140"/>
+      <circ-port dir="out" pin="870,550" x="270" y="160"/>
+      <circ-port dir="out" pin="960,550" x="270" y="180"/>
+    </appear>
+    <comp lib="0" loc="(1060,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="MEM_to_Reg"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(120,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="Opcode"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(120,570)" name="Splitter">
+      <a name="appear" val="center"/>
+      <a name="bit2" val="none"/>
+      <a name="bit3" val="none"/>
+      <a name="facing" val="south"/>
+      <a name="incoming" val="4"/>
+      <a name="spacing" val="9"/>
+    </comp>
+    <comp lib="0" loc="(460,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="RegDst"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(530,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="ALUOp1"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(600,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="ALUOp0"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(600,590)" name="Ground"/>
+    <comp lib="0" loc="(680,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="ALUsrc"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(770,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="MEM_Read"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(870,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="MEM_Write"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(960,550)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="Reg_Write"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(100,590)" name="NOT Gate"/>
+    <comp lib="1" loc="(200,590)" name="NOT Gate"/>
+    <comp lib="1" loc="(340,600)" name="AND Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(340,680)" name="OR Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(340,740)" name="AND Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(340,800)" name="AND Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="1" loc="(340,860)" name="OR Gate">
+      <a name="size" val="30"/>
+    </comp>
+    <comp lib="9" loc="(104,182)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="ALUsrc"/>
+    </comp>
+    <comp lib="9" loc="(107,114)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="RegDst"/>
+    </comp>
+    <comp lib="9" loc="(108,158)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="ALUOp0"/>
+    </comp>
+    <comp lib="9" loc="(109,135)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="ALUOp1"/>
+    </comp>
+    <comp lib="9" loc="(109,58)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="Opcode[4] = "/>
+    </comp>
+    <comp lib="9" loc="(119,254)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="Reg_Write"/>
+    </comp>
+    <comp lib="9" loc="(121,207)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="MEM_Read"/>
+    </comp>
+    <comp lib="9" loc="(123,232)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="MEM_Write"/>
+    </comp>
+    <comp lib="9" loc="(128,278)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="MEM_to_Reg"/>
+    </comp>
+    <comp lib="9" loc="(163,330)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="from Opcode[4], will generate 8-bit signals."/>
+    </comp>
+    <comp lib="9" loc="(208,348)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="Opcode[4] is orgenize according R-Type, Lw, Sw, ADDI "/>
+    </comp>
+    <comp lib="9" loc="(209,58)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype italic 16"/>
+      <a name="text" val="op3 op2 op1 op0"/>
+    </comp>
+    <comp lib="9" loc="(211,37)" name="Text">
+      <a name="color" val="#ff0000"/>
+      <a name="font" val="Palatino Linotype bold 24"/>
+      <a name="text" val="============ MANUAL ============ "/>
+      <a name="valign" val="bottom"/>
+    </comp>
+    <comp lib="9" loc="(229,417)" name="Text">
+      <a name="color" val="#ff0000"/>
+      <a name="font" val="Palatino Linotype bold 24"/>
+      <a name="text" val="===================================== "/>
+      <a name="valign" val="bottom"/>
+    </comp>
+    <comp lib="9" loc="(32,41)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="INPUT:"/>
+    </comp>
+    <comp lib="9" loc="(329,373)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="0, 1, 2 ,3 respectufuly"/>
+    </comp>
+    <comp lib="9" loc="(40,96)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="OUTPUT:"/>
+    </comp>
+    <comp lib="9" loc="(446,60)" name="Text">
+      <a name="color" val="#ff8834"/>
+      <a name="font" val="Palatino Linotype plain 16"/>
+      <a name="text" val="// after minimazation, only needs are op1 and op0"/>
+    </comp>
+    <comp lib="9" loc="(51,308)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="FUNCTION:"/>
+    </comp>
+    <wire from="(100,590)" to="(100,610)"/>
+    <wire from="(100,610)" to="(100,730)"/>
+    <wire from="(100,610)" to="(310,610)"/>
+    <wire from="(100,730)" to="(100,850)"/>
+    <wire from="(100,730)" to="(310,730)"/>
+    <wire from="(100,850)" to="(310,850)"/>
+    <wire from="(1060,550)" to="(1060,740)"/>
+    <wire from="(120,550)" to="(120,570)"/>
+    <wire from="(120,590)" to="(120,690)"/>
+    <wire from="(120,590)" to="(170,590)"/>
+    <wire from="(120,690)" to="(120,750)"/>
+    <wire from="(120,690)" to="(310,690)"/>
+    <wire from="(120,750)" to="(120,870)"/>
+    <wire from="(120,750)" to="(310,750)"/>
+    <wire from="(120,870)" to="(310,870)"/>
+    <wire from="(200,590)" to="(200,810)"/>
+    <wire from="(200,590)" to="(310,590)"/>
+    <wire from="(200,810)" to="(310,810)"/>
+    <wire from="(30,590)" to="(30,670)"/>
+    <wire from="(30,590)" to="(70,590)"/>
+    <wire from="(30,670)" to="(30,790)"/>
+    <wire from="(30,670)" to="(310,670)"/>
+    <wire from="(30,790)" to="(310,790)"/>
+    <wire from="(340,600)" to="(460,600)"/>
+    <wire from="(340,680)" to="(680,680)"/>
+    <wire from="(340,740)" to="(770,740)"/>
+    <wire from="(340,800)" to="(870,800)"/>
+    <wire from="(340,860)" to="(960,860)"/>
+    <wire from="(460,550)" to="(460,600)"/>
+    <wire from="(460,600)" to="(530,600)"/>
+    <wire from="(530,550)" to="(530,600)"/>
+    <wire from="(600,550)" to="(600,590)"/>
+    <wire from="(680,550)" to="(680,680)"/>
+    <wire from="(770,550)" to="(770,740)"/>
+    <wire from="(770,740)" to="(1060,740)"/>
+    <wire from="(870,550)" to="(870,800)"/>
+    <wire from="(960,550)" to="(960,860)"/>
+  </circuit>
+</project>
