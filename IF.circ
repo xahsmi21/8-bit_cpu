@@ -146,10 +146,6 @@
       <a name="label" val="PCout"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="0" loc="(310,290)" name="Tunnel">
-      <a name="label" val="PCout"/>
-      <a name="width" val="8"/>
-    </comp>
     <comp lib="0" loc="(340,610)" name="Pin">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="west"/>
@@ -192,13 +188,13 @@
       <a name="labelvisible" val="true"/>
     </comp>
     <comp lib="6" loc="(210,400)" name="Button"/>
-    <comp lib="9" loc="(1480,139)" name="Text">
+    <comp lib="9" loc="(1480,135)" name="Text">
       <a name="text" val="IF/ID REG"/>
     </comp>
-    <comp lib="9" loc="(199,379)" name="Text">
+    <comp lib="9" loc="(195,375)" name="Text">
       <a name="text" val="rest btn"/>
     </comp>
-    <comp lib="9" loc="(243,469)" name="Text">
+    <comp lib="9" loc="(240,465)" name="Text">
       <a name="text" val="pc + 1"/>
     </comp>
     <wire from="(1000,260)" to="(1000,270)"/>
