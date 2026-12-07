@@ -78,9 +78,7 @@
       <circ-port dir="in" pin="340,470" x="350" y="290"/>
       <circ-port dir="out" pin="560,400" x="570" y="270"/>
     </appear>
-    <comp lib="0" loc="(190,380)" name="Power">
-      <a name="facing" val="west"/>
-    </comp>
+    <comp lib="0" loc="(200,380)" name="Constant"/>
     <comp lib="0" loc="(240,350)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="south"/>
@@ -144,7 +142,7 @@
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="16-instuction := 16 / 16 = 1 bytes"/>
     </comp>
-    <wire from="(190,380)" to="(230,380)"/>
+    <wire from="(200,380)" to="(230,380)"/>
     <wire from="(240,350)" to="(240,370)"/>
     <wire from="(260,380)" to="(310,380)"/>
     <wire from="(280,400)" to="(280,410)"/>
