@@ -60,251 +60,427 @@
     <a name="clabelup" val="west"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="128"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="134">Opcode</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="58"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="64">Opcode</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="59"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">RegDst</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">Stall</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="79"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="84">ALUOp1</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="84">RegDst</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="99"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="104">ALUOp0</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="104">ALUOp1</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="119"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="124">ALUsrc</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="124">ALUOp0</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="139"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="144">MEM_Read</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="144">ALUsrc</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="159"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="164">MEM_Write</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="164">MEM_Read</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="179"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="184">Reg_Write</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="184">MEM_Write</text>
       <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="199"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="204">MEM_to_Reg</text>
-      <rect fill="#ffffff" height="20" stroke="none" width="200" x="60" y="210"/>
-      <rect fill="none" height="180" stroke="#ffffff" stroke-width="2" width="200" x="60" y="50"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="224">Control_Unit</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="204">Reg_Write</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="260" y="219"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="224">MEM_to_Reg</text>
+      <rect fill="#ffffff" height="20" stroke="none" width="200" x="60" y="230"/>
+      <rect fill="none" height="200" stroke="#ffffff" stroke-width="2" width="200" x="60" y="50"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="244">Control_Unit</text>
       <circ-anchor facing="east" x="270" y="60"/>
-      <circ-port dir="in" pin="120,550" x="50" y="130"/>
-      <circ-port dir="out" pin="1060,550" x="270" y="200"/>
-      <circ-port dir="out" pin="460,550" x="270" y="60"/>
-      <circ-port dir="out" pin="530,550" x="270" y="80"/>
-      <circ-port dir="out" pin="600,550" x="270" y="100"/>
-      <circ-port dir="out" pin="680,550" x="270" y="120"/>
-      <circ-port dir="out" pin="770,550" x="270" y="140"/>
-      <circ-port dir="out" pin="870,550" x="270" y="160"/>
-      <circ-port dir="out" pin="960,550" x="270" y="180"/>
+      <circ-port dir="in" pin="100,550" x="50" y="60"/>
+      <circ-port dir="out" pin="1030,420" x="270" y="160"/>
+      <circ-port dir="out" pin="1130,420" x="270" y="180"/>
+      <circ-port dir="out" pin="1220,420" x="270" y="200"/>
+      <circ-port dir="out" pin="1320,420" x="270" y="220"/>
+      <circ-port dir="out" pin="720,420" x="270" y="80"/>
+      <circ-port dir="out" pin="790,420" x="270" y="100"/>
+      <circ-port dir="out" pin="860,420" x="270" y="120"/>
+      <circ-port dir="out" pin="940,420" x="270" y="140"/>
+      <circ-port dir="out" pin="970,240" x="270" y="60"/>
     </appear>
-    <comp lib="0" loc="(1060,550)" name="Pin">
+    <comp lib="0" loc="(100,550)" name="Pin">
       <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="label" val="MEM_to_Reg"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(120,550)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
       <a name="label" val="Opcode"/>
       <a name="width" val="4"/>
     </comp>
-    <comp lib="0" loc="(120,570)" name="Splitter">
-      <a name="appear" val="center"/>
-      <a name="bit2" val="none"/>
-      <a name="bit3" val="none"/>
-      <a name="facing" val="south"/>
-      <a name="incoming" val="4"/>
-      <a name="spacing" val="9"/>
-    </comp>
-    <comp lib="0" loc="(460,550)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="label" val="RegDst"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(530,550)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="label" val="ALUOp1"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(600,550)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="label" val="ALUOp0"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(600,590)" name="Ground"/>
-    <comp lib="0" loc="(680,550)" name="Pin">
-      <a name="appearance" val="classic"/>
-      <a name="facing" val="south"/>
-      <a name="label" val="ALUsrc"/>
-      <a name="type" val="output"/>
-    </comp>
-    <comp lib="0" loc="(770,550)" name="Pin">
+    <comp lib="0" loc="(1030,420)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="south"/>
       <a name="label" val="MEM_Read"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="0" loc="(870,550)" name="Pin">
+    <comp lib="0" loc="(1130,420)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="south"/>
       <a name="label" val="MEM_Write"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="0" loc="(960,550)" name="Pin">
+    <comp lib="0" loc="(1220,420)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="south"/>
       <a name="label" val="Reg_Write"/>
       <a name="type" val="output"/>
     </comp>
-    <comp lib="1" loc="(100,590)" name="NOT Gate"/>
-    <comp lib="1" loc="(200,590)" name="NOT Gate"/>
-    <comp lib="1" loc="(340,600)" name="AND Gate">
+    <comp lib="0" loc="(130,550)" name="Splitter">
+      <a name="appear" val="center"/>
+      <a name="bit0" val="3"/>
+      <a name="bit1" val="2"/>
+      <a name="bit2" val="1"/>
+      <a name="bit3" val="0"/>
+      <a name="fanout" val="4"/>
+      <a name="incoming" val="4"/>
+      <a name="spacing" val="4"/>
+    </comp>
+    <comp lib="0" loc="(1320,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="MEM_to_Reg"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(200,860)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="R_TYPE"/>
+    </comp>
+    <comp lib="0" loc="(320,860)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Lw"/>
+    </comp>
+    <comp lib="0" loc="(430,860)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Sw"/>
+    </comp>
+    <comp lib="0" loc="(540,860)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="ADDI"/>
+    </comp>
+    <comp lib="0" loc="(720,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="RegDst"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(790,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="ALUOp1"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(80,1010)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="R_TYPE"/>
+    </comp>
+    <comp lib="0" loc="(80,1050)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Lw"/>
+    </comp>
+    <comp lib="0" loc="(80,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Sw"/>
+    </comp>
+    <comp lib="0" loc="(80,1130)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ADDI"/>
+    </comp>
+    <comp lib="0" loc="(860,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="ALUOp0"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(860,450)" name="Ground"/>
+    <comp lib="0" loc="(940,420)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="ALUsrc"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="0" loc="(970,240)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="Stall"/>
+      <a name="type" val="output"/>
+    </comp>
+    <comp lib="1" loc="(1220,460)" name="OR Gate">
+      <a name="facing" val="north"/>
+      <a name="inputs" val="3"/>
       <a name="size" val="30"/>
     </comp>
-    <comp lib="1" loc="(340,680)" name="OR Gate">
+    <comp lib="1" loc="(170,670)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(190,700)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(200,840)" name="AND Gate">
+      <a name="facing" val="south"/>
+      <a name="inputs" val="4"/>
+      <a name="label" val="R_TYPE"/>
+      <a name="size" val="70"/>
+    </comp>
+    <comp lib="1" loc="(210,720)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(230,750)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(290,660)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(310,690)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(320,840)" name="AND Gate">
+      <a name="facing" val="south"/>
+      <a name="inputs" val="4"/>
+      <a name="label" val="Lw"/>
+      <a name="size" val="70"/>
+    </comp>
+    <comp lib="1" loc="(330,710)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(400,670)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(420,700)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(430,840)" name="AND Gate">
+      <a name="facing" val="south"/>
+      <a name="inputs" val="4"/>
+      <a name="label" val="Sw"/>
+      <a name="size" val="70"/>
+    </comp>
+    <comp lib="1" loc="(460,750)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(510,680)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(530,710)" name="NOT Gate">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="1" loc="(540,840)" name="AND Gate">
+      <a name="facing" val="south"/>
+      <a name="inputs" val="4"/>
+      <a name="label" val="ADDI"/>
+      <a name="size" val="70"/>
+    </comp>
+    <comp lib="1" loc="(940,570)" name="OR Gate">
+      <a name="facing" val="north"/>
+      <a name="inputs" val="3"/>
       <a name="size" val="30"/>
     </comp>
-    <comp lib="1" loc="(340,740)" name="AND Gate">
-      <a name="size" val="30"/>
+    <comp lib="1" loc="(970,260)" name="NOR Gate">
+      <a name="facing" val="north"/>
+      <a name="inputs" val="8"/>
+      <a name="size" val="70"/>
     </comp>
-    <comp lib="1" loc="(340,800)" name="AND Gate">
-      <a name="size" val="30"/>
-    </comp>
-    <comp lib="1" loc="(340,860)" name="OR Gate">
-      <a name="size" val="30"/>
-    </comp>
-    <comp lib="9" loc="(104,182)" name="Text">
+    <comp lib="9" loc="(100,187)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="ALUsrc"/>
     </comp>
-    <comp lib="9" loc="(107,114)" name="Text">
+    <comp lib="9" loc="(105,117)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="RegDst"/>
     </comp>
-    <comp lib="9" loc="(108,158)" name="Text">
-      <a name="color" val="#ffffff"/>
-      <a name="font" val="Palatino Linotype bold 16"/>
-      <a name="text" val="ALUOp0"/>
-    </comp>
-    <comp lib="9" loc="(109,135)" name="Text">
+    <comp lib="9" loc="(105,142)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="ALUOp1"/>
     </comp>
-    <comp lib="9" loc="(109,58)" name="Text">
+    <comp lib="9" loc="(105,162)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="ALUOp0"/>
+    </comp>
+    <comp lib="9" loc="(105,55)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="Opcode[4] = "/>
     </comp>
-    <comp lib="9" loc="(119,254)" name="Text">
+    <comp lib="9" loc="(105,95)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="Stall"/>
+    </comp>
+    <comp lib="9" loc="(115,257)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="Reg_Write"/>
     </comp>
-    <comp lib="9" loc="(121,207)" name="Text">
+    <comp lib="9" loc="(120,212)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="MEM_Read"/>
     </comp>
-    <comp lib="9" loc="(123,232)" name="Text">
+    <comp lib="9" loc="(120,237)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="MEM_Write"/>
     </comp>
-    <comp lib="9" loc="(128,278)" name="Text">
+    <comp lib="9" loc="(125,282)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="MEM_to_Reg"/>
     </comp>
-    <comp lib="9" loc="(163,330)" name="Text">
+    <comp lib="9" loc="(174,323)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
-      <a name="text" val="from Opcode[4], will generate 8-bit signals."/>
+      <a name="text" val="from Opcode[4], will generate 9-bit signals."/>
     </comp>
-    <comp lib="9" loc="(208,348)" name="Text">
-      <a name="color" val="#ffffff"/>
-      <a name="font" val="Palatino Linotype bold 16"/>
-      <a name="text" val="Opcode[4] is orgenize according R-Type, Lw, Sw, ADDI "/>
-    </comp>
-    <comp lib="9" loc="(209,58)" name="Text">
+    <comp lib="9" loc="(205,55)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype italic 16"/>
       <a name="text" val="op3 op2 op1 op0"/>
     </comp>
-    <comp lib="9" loc="(211,37)" name="Text">
+    <comp lib="9" loc="(210,35)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="font" val="Palatino Linotype bold 24"/>
       <a name="text" val="============ MANUAL ============ "/>
       <a name="valign" val="bottom"/>
     </comp>
-    <comp lib="9" loc="(229,417)" name="Text">
+    <comp lib="9" loc="(211,345)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="Opcode[4] is orgenize according R-Type, Lw, Sw, ADDI "/>
+    </comp>
+    <comp lib="9" loc="(225,420)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="font" val="Palatino Linotype bold 24"/>
       <a name="text" val="===================================== "/>
       <a name="valign" val="bottom"/>
     </comp>
-    <comp lib="9" loc="(32,41)" name="Text">
+    <comp lib="9" loc="(30,40)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="INPUT:"/>
     </comp>
-    <comp lib="9" loc="(329,373)" name="Text">
+    <comp lib="9" loc="(325,371)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="0, 1, 2 ,3 respectufuly"/>
     </comp>
-    <comp lib="9" loc="(40,96)" name="Text">
+    <comp lib="9" loc="(40,80)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="OUTPUT:"/>
     </comp>
-    <comp lib="9" loc="(446,60)" name="Text">
-      <a name="color" val="#ff8834"/>
-      <a name="font" val="Palatino Linotype plain 16"/>
-      <a name="text" val="// after minimazation, only needs are op1 and op0"/>
-    </comp>
-    <comp lib="9" loc="(51,308)" name="Text">
+    <comp lib="9" loc="(50,305)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
       <a name="text" val="FUNCTION:"/>
     </comp>
-    <wire from="(100,590)" to="(100,610)"/>
-    <wire from="(100,610)" to="(100,730)"/>
-    <wire from="(100,610)" to="(310,610)"/>
-    <wire from="(100,730)" to="(100,850)"/>
-    <wire from="(100,730)" to="(310,730)"/>
-    <wire from="(100,850)" to="(310,850)"/>
-    <wire from="(1060,550)" to="(1060,740)"/>
-    <wire from="(120,550)" to="(120,570)"/>
-    <wire from="(120,590)" to="(120,690)"/>
-    <wire from="(120,590)" to="(170,590)"/>
-    <wire from="(120,690)" to="(120,750)"/>
-    <wire from="(120,690)" to="(310,690)"/>
-    <wire from="(120,750)" to="(120,870)"/>
-    <wire from="(120,750)" to="(310,750)"/>
-    <wire from="(120,870)" to="(310,870)"/>
-    <wire from="(200,590)" to="(200,810)"/>
-    <wire from="(200,590)" to="(310,590)"/>
-    <wire from="(200,810)" to="(310,810)"/>
-    <wire from="(30,590)" to="(30,670)"/>
-    <wire from="(30,590)" to="(70,590)"/>
-    <wire from="(30,670)" to="(30,790)"/>
-    <wire from="(30,670)" to="(310,670)"/>
-    <wire from="(30,790)" to="(310,790)"/>
-    <wire from="(340,600)" to="(460,600)"/>
-    <wire from="(340,680)" to="(680,680)"/>
-    <wire from="(340,740)" to="(770,740)"/>
-    <wire from="(340,800)" to="(870,800)"/>
-    <wire from="(340,860)" to="(960,860)"/>
-    <wire from="(460,550)" to="(460,600)"/>
-    <wire from="(460,600)" to="(530,600)"/>
-    <wire from="(530,550)" to="(530,600)"/>
-    <wire from="(600,550)" to="(600,590)"/>
-    <wire from="(680,550)" to="(680,680)"/>
-    <wire from="(770,550)" to="(770,740)"/>
-    <wire from="(770,740)" to="(1060,740)"/>
-    <wire from="(870,550)" to="(870,800)"/>
-    <wire from="(960,550)" to="(960,860)"/>
+    <wire from="(100,550)" to="(130,550)"/>
+    <wire from="(1000,340)" to="(1000,360)"/>
+    <wire from="(1000,360)" to="(1260,360)"/>
+    <wire from="(1010,340)" to="(1380,340)"/>
+    <wire from="(1030,1050)" to="(1220,1050)"/>
+    <wire from="(1030,420)" to="(1030,430)"/>
+    <wire from="(1030,430)" to="(1030,1050)"/>
+    <wire from="(1030,430)" to="(1080,430)"/>
+    <wire from="(1080,380)" to="(1080,430)"/>
+    <wire from="(1130,420)" to="(1130,430)"/>
+    <wire from="(1130,430)" to="(1130,1090)"/>
+    <wire from="(1130,430)" to="(1180,430)"/>
+    <wire from="(1180,370)" to="(1180,430)"/>
+    <wire from="(1210,490)" to="(1210,1010)"/>
+    <wire from="(1220,1050)" to="(1320,1050)"/>
+    <wire from="(1220,420)" to="(1220,450)"/>
+    <wire from="(1220,450)" to="(1220,460)"/>
+    <wire from="(1220,450)" to="(1260,450)"/>
+    <wire from="(1220,490)" to="(1220,1050)"/>
+    <wire from="(1230,490)" to="(1230,1130)"/>
+    <wire from="(1260,360)" to="(1260,450)"/>
+    <wire from="(1320,420)" to="(1320,440)"/>
+    <wire from="(1320,440)" to="(1320,1050)"/>
+    <wire from="(1320,440)" to="(1380,440)"/>
+    <wire from="(1380,340)" to="(1380,440)"/>
+    <wire from="(150,470)" to="(170,470)"/>
+    <wire from="(150,510)" to="(190,510)"/>
+    <wire from="(150,550)" to="(210,550)"/>
+    <wire from="(150,590)" to="(230,590)"/>
+    <wire from="(170,470)" to="(170,640)"/>
+    <wire from="(170,470)" to="(290,470)"/>
+    <wire from="(170,670)" to="(170,770)"/>
+    <wire from="(190,510)" to="(190,670)"/>
+    <wire from="(190,510)" to="(310,510)"/>
+    <wire from="(190,700)" to="(190,770)"/>
+    <wire from="(200,840)" to="(200,860)"/>
+    <wire from="(210,550)" to="(210,690)"/>
+    <wire from="(210,550)" to="(330,550)"/>
+    <wire from="(210,720)" to="(210,770)"/>
+    <wire from="(230,590)" to="(230,720)"/>
+    <wire from="(230,590)" to="(350,590)"/>
+    <wire from="(230,750)" to="(230,770)"/>
+    <wire from="(290,470)" to="(290,630)"/>
+    <wire from="(290,470)" to="(400,470)"/>
+    <wire from="(290,660)" to="(290,770)"/>
+    <wire from="(310,510)" to="(310,660)"/>
+    <wire from="(310,510)" to="(420,510)"/>
+    <wire from="(310,690)" to="(310,770)"/>
+    <wire from="(320,840)" to="(320,860)"/>
+    <wire from="(330,550)" to="(330,680)"/>
+    <wire from="(330,550)" to="(440,550)"/>
+    <wire from="(330,710)" to="(330,770)"/>
+    <wire from="(350,590)" to="(350,770)"/>
+    <wire from="(350,590)" to="(460,590)"/>
+    <wire from="(400,470)" to="(400,640)"/>
+    <wire from="(400,470)" to="(510,470)"/>
+    <wire from="(400,670)" to="(400,770)"/>
+    <wire from="(420,510)" to="(420,670)"/>
+    <wire from="(420,510)" to="(530,510)"/>
+    <wire from="(420,700)" to="(420,770)"/>
+    <wire from="(430,840)" to="(430,860)"/>
+    <wire from="(440,550)" to="(440,770)"/>
+    <wire from="(440,550)" to="(550,550)"/>
+    <wire from="(460,590)" to="(460,720)"/>
+    <wire from="(460,590)" to="(570,590)"/>
+    <wire from="(460,750)" to="(460,770)"/>
+    <wire from="(510,470)" to="(510,650)"/>
+    <wire from="(510,680)" to="(510,770)"/>
+    <wire from="(530,510)" to="(530,680)"/>
+    <wire from="(530,710)" to="(530,770)"/>
+    <wire from="(540,840)" to="(540,860)"/>
+    <wire from="(550,550)" to="(550,770)"/>
+    <wire from="(570,590)" to="(570,770)"/>
+    <wire from="(720,1010)" to="(790,1010)"/>
+    <wire from="(720,420)" to="(720,430)"/>
+    <wire from="(720,430)" to="(720,1010)"/>
+    <wire from="(720,430)" to="(750,430)"/>
+    <wire from="(750,340)" to="(750,430)"/>
+    <wire from="(750,340)" to="(930,340)"/>
+    <wire from="(790,1010)" to="(1210,1010)"/>
+    <wire from="(790,420)" to="(790,430)"/>
+    <wire from="(790,430)" to="(790,1010)"/>
+    <wire from="(790,430)" to="(830,430)"/>
+    <wire from="(80,1010)" to="(720,1010)"/>
+    <wire from="(80,1050)" to="(930,1050)"/>
+    <wire from="(80,1090)" to="(940,1090)"/>
+    <wire from="(80,1130)" to="(950,1130)"/>
+    <wire from="(830,350)" to="(830,430)"/>
+    <wire from="(830,350)" to="(940,350)"/>
+    <wire from="(860,420)" to="(860,430)"/>
+    <wire from="(860,430)" to="(860,450)"/>
+    <wire from="(860,430)" to="(920,430)"/>
+    <wire from="(920,360)" to="(920,430)"/>
+    <wire from="(920,360)" to="(950,360)"/>
+    <wire from="(930,1050)" to="(1030,1050)"/>
+    <wire from="(930,600)" to="(930,1050)"/>
+    <wire from="(940,1090)" to="(1130,1090)"/>
+    <wire from="(940,340)" to="(940,350)"/>
+    <wire from="(940,420)" to="(940,430)"/>
+    <wire from="(940,430)" to="(940,570)"/>
+    <wire from="(940,430)" to="(970,430)"/>
+    <wire from="(940,600)" to="(940,1090)"/>
+    <wire from="(950,1130)" to="(1230,1130)"/>
+    <wire from="(950,340)" to="(950,360)"/>
+    <wire from="(950,600)" to="(950,1130)"/>
+    <wire from="(960,340)" to="(960,380)"/>
+    <wire from="(960,380)" to="(970,380)"/>
+    <wire from="(970,240)" to="(970,260)"/>
+    <wire from="(970,380)" to="(970,430)"/>
+    <wire from="(980,340)" to="(980,380)"/>
+    <wire from="(980,380)" to="(1080,380)"/>
+    <wire from="(990,340)" to="(990,370)"/>
+    <wire from="(990,370)" to="(1180,370)"/>
   </circuit>
 </project>
