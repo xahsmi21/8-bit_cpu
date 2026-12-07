@@ -60,27 +60,31 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="59"/>
-      <polyline fill="none" points="61,56 68,60 61,64" stroke="#000000" stroke-width="2"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="73" y="64">clk</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="79"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="84">PC_Write</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="99"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="104">rst</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="260" y="58"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">addr_o</text>
-      <rect fill="#ffffff" height="20" stroke="none" width="200" x="60" y="110"/>
-      <rect fill="none" height="80" stroke="#ffffff" stroke-width="2" width="200" x="60" y="50"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="124">PC_8bit</text>
-      <circ-anchor facing="east" x="270" y="60"/>
-      <circ-port dir="in" pin="210,440" x="50" y="80"/>
-      <circ-port dir="in" pin="280,410" x="50" y="60"/>
-      <circ-port dir="in" pin="340,470" x="50" y="100"/>
-      <circ-port dir="out" pin="560,400" x="270" y="60"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="350" y="269"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="365" y="274">Stall</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="350" y="249"/>
+      <polyline fill="none" points="361,246 368,250 361,254" stroke="#000000" stroke-width="2"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="373" y="254">clk</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="350" y="289"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="365" y="294">rst</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="560" y="268"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="555" y="274">addr_o</text>
+      <rect fill="#ffffff" height="20" stroke="none" width="200" x="360" y="300"/>
+      <rect fill="none" height="80" stroke="#ffffff" stroke-width="2" width="200" x="360" y="240"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="460" y="314">PC_8bit</text>
+      <circ-anchor facing="east" x="570" y="270"/>
+      <circ-port dir="in" pin="240,350" x="350" y="270"/>
+      <circ-port dir="in" pin="280,410" x="350" y="250"/>
+      <circ-port dir="in" pin="340,470" x="350" y="290"/>
+      <circ-port dir="out" pin="560,400" x="570" y="270"/>
     </appear>
-    <comp lib="0" loc="(210,440)" name="Pin">
+    <comp lib="0" loc="(190,380)" name="Power">
+      <a name="facing" val="west"/>
+    </comp>
+    <comp lib="0" loc="(240,350)" name="Pin">
       <a name="appearance" val="classic"/>
-      <a name="label" val="PC_Write"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="Stall"/>
     </comp>
     <comp lib="0" loc="(280,410)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -93,7 +97,6 @@
       <a name="label" val="rst"/>
     </comp>
     <comp lib="0" loc="(440,250)" name="Constant">
-      <a name="value" val="0x2"/>
       <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(480,310)" name="Ground"/>
@@ -105,41 +108,44 @@
       <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(700,270)" name="NoConnect"/>
+    <comp lib="1" loc="(260,380)" name="Controlled Inverter">
+      <a name="control" val="left"/>
+    </comp>
     <comp lib="13" loc="(700,250)" name="add_sub">
       <a name="label" val="Addition"/>
     </comp>
     <comp lib="5" loc="(310,330)" name="Register">
       <a name="appearance" val="logisim_evolution"/>
     </comp>
-    <comp lib="9" loc="(483,117)" name="Text">
+    <comp lib="9" loc="(480,115)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
-      <a name="text" val="PC = PC + 2"/>
+      <a name="text" val="PC = PC + 1"/>
     </comp>
-    <comp lib="9" loc="(485,37)" name="Text">
-      <a name="color" val="#ff0000"/>
-      <a name="font" val="Palatino Linotype bold 24"/>
-      <a name="text" val="============ MANUAL ============ "/>
-      <a name="valign" val="bottom"/>
-    </comp>
-    <comp lib="9" loc="(485,92)" name="Text">
-      <a name="color" val="#ffffff"/>
-      <a name="font" val="Palatino Linotype bold 16"/>
-      <a name="text" val="16-instuction := 16 / 8 = 2 bytes"/>
-    </comp>
-    <comp lib="9" loc="(488,166)" name="Text">
+    <comp lib="9" loc="(485,165)" name="Text">
       <a name="color" val="#ff0000"/>
       <a name="font" val="Palatino Linotype bold 24"/>
       <a name="text" val="================================ "/>
       <a name="valign" val="bottom"/>
     </comp>
-    <comp lib="9" loc="(489,67)" name="Text">
+    <comp lib="9" loc="(485,35)" name="Text">
+      <a name="color" val="#ff0000"/>
+      <a name="font" val="Palatino Linotype bold 24"/>
+      <a name="text" val="============ MANUAL ============ "/>
+      <a name="valign" val="bottom"/>
+    </comp>
+    <comp lib="9" loc="(485,65)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="font" val="Palatino Linotype bold 16"/>
-      <a name="text" val="BYTE ADDESSING"/>
+      <a name="text" val="WORD ADDESSING, Word=16 bits"/>
     </comp>
-    <wire from="(210,440)" to="(260,440)"/>
-    <wire from="(260,380)" to="(260,440)"/>
+    <comp lib="9" loc="(485,90)" name="Text">
+      <a name="color" val="#ffffff"/>
+      <a name="font" val="Palatino Linotype bold 16"/>
+      <a name="text" val="16-instuction := 16 / 16 = 1 bytes"/>
+    </comp>
+    <wire from="(190,380)" to="(230,380)"/>
+    <wire from="(240,350)" to="(240,370)"/>
     <wire from="(260,380)" to="(310,380)"/>
     <wire from="(280,400)" to="(280,410)"/>
     <wire from="(280,400)" to="(310,400)"/>
