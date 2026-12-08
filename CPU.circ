@@ -19,11 +19,12 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#Reg_File.circ" name="13"/>
-  <lib desc="file#PC.circ" name="14"/>
-  <lib desc="file#IF.circ" name="15"/>
-  <lib desc="file#Control_Unit.circ" name="16"/>
-  <lib desc="file#IF_ID_Reg.circ" name="17"/>
+  <lib desc="file#PC.circ" name="13"/>
+  <lib desc="file#ID_EXE_Reg.circ" name="14"/>
+  <lib desc="file#Control_Unit.circ" name="15"/>
+  <lib desc="file#IF.circ" name="16"/>
+  <lib desc="file#Reg_File.circ" name="17"/>
+  <lib desc="file#IF_ID_Reg.circ" name="18"/>
   <main name="cpu"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -66,9 +67,6 @@
     <comp lib="0" loc="(1110,60)" name="Tunnel">
       <a name="label" val="Stall"/>
     </comp>
-    <comp lib="0" loc="(1180,80)" name="Tunnel">
-      <a name="label" val="RegDst"/>
-    </comp>
     <comp lib="0" loc="(360,610)" name="Clock">
       <a name="appearance" val="NewPins"/>
       <a name="facing" val="north"/>
@@ -84,17 +82,13 @@
       <a name="in_width" val="6"/>
       <a name="out_width" val="8"/>
     </comp>
-    <comp lib="0" loc="(980,400)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="RegDst"/>
-    </comp>
-    <comp lib="13" loc="(1200,310)" name="Register_File"/>
-    <comp lib="14" loc="(300,350)" name="PC_8bit"/>
-    <comp lib="15" loc="(600,350)" name="IF_stage"/>
-    <comp lib="16" loc="(1100,60)" name="Control_Unit"/>
-    <comp lib="17" loc="(850,410)" name="IF_ID_Register"/>
+    <comp lib="13" loc="(300,350)" name="PC_8bit"/>
+    <comp lib="14" loc="(1720,280)" name="ID_EXE_Register"/>
+    <comp lib="15" loc="(1100,60)" name="Control_Unit"/>
+    <comp lib="16" loc="(600,350)" name="IF_stage"/>
+    <comp lib="17" loc="(1200,310)" name="Register_File"/>
+    <comp lib="18" loc="(850,410)" name="IF_ID_Register"/>
     <wire from="(1100,60)" to="(1110,60)"/>
-    <wire from="(1100,80)" to="(1180,80)"/>
     <wire from="(300,350)" to="(380,350)"/>
     <wire from="(360,570)" to="(360,610)"/>
     <wire from="(360,570)" to="(630,570)"/>
@@ -107,6 +101,8 @@
     <wire from="(630,370)" to="(630,450)"/>
     <wire from="(630,450)" to="(630,570)"/>
     <wire from="(630,450)" to="(960,450)"/>
+    <wire from="(630,570)" to="(630,580)"/>
+    <wire from="(630,580)" to="(1480,580)"/>
     <wire from="(80,370)" to="(80,420)"/>
     <wire from="(850,330)" to="(860,330)"/>
     <wire from="(850,350)" to="(870,350)"/>
