@@ -59,34 +59,38 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="310" y="398"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="325" y="404">Write_Data</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="310" y="419"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="325" y="424">Reg_Write</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="310" y="378"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="325" y="384">Write_Addr</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="310" y="338"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="325" y="344">Read_Addr0</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="310" y="358"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="325" y="364">Read_Addr1</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="310" y="439"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="325" y="444">rst</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="520" y="338"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="515" y="344">Read_Data0</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="520" y="368"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="515" y="374">Read_Data1</text>
-      <rect fill="#ffffff" height="20" stroke="none" width="200" x="320" y="450"/>
-      <rect fill="none" height="140" stroke="#ffffff" stroke-width="2" width="200" x="320" y="330"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="420" y="464">Register_File</text>
-      <circ-anchor facing="east" x="530" y="340"/>
-      <circ-port dir="in" pin="140,330" x="310" y="380"/>
-      <circ-port dir="in" pin="280,150" x="310" y="400"/>
-      <circ-port dir="in" pin="40,310" x="310" y="420"/>
-      <circ-port dir="in" pin="580,1020" x="310" y="440"/>
-      <circ-port dir="in" pin="930,400" x="310" y="340"/>
-      <circ-port dir="in" pin="930,770" x="310" y="360"/>
-      <circ-port dir="out" pin="1010,320" x="530" y="340"/>
-      <circ-port dir="out" pin="1010,690" x="530" y="370"/>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="360" y="278"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="375" y="284">Write_Data</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="360" y="299"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="375" y="304">Reg_Write</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="360" y="248"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="375" y="254">Write_Addr</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="360" y="208"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="375" y="214">Read_Addr0</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="360" y="228"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="375" y="234">Read_Addr1</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="360" y="319"/>
+      <polyline fill="none" points="371,316 378,320 371,324" stroke="#000000" stroke-width="2"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="383" y="324">clk</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="360" y="329"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="375" y="334">rst</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="570" y="208"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="565" y="214">Read_Data0</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="570" y="228"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="565" y="234">Read_Data1</text>
+      <rect fill="#ffffff" height="20" stroke="none" width="200" x="370" y="340"/>
+      <rect fill="none" height="160" stroke="#ffffff" stroke-width="2" width="200" x="370" y="200"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="470" y="354">Register_File</text>
+      <circ-anchor facing="east" x="580" y="210"/>
+      <circ-port dir="in" pin="140,330" x="360" y="250"/>
+      <circ-port dir="in" pin="280,150" x="360" y="280"/>
+      <circ-port dir="in" pin="370,1000" x="360" y="320"/>
+      <circ-port dir="in" pin="40,310" x="360" y="300"/>
+      <circ-port dir="in" pin="580,1020" x="360" y="330"/>
+      <circ-port dir="in" pin="930,400" x="360" y="210"/>
+      <circ-port dir="in" pin="930,770" x="360" y="230"/>
+      <circ-port dir="out" pin="1010,320" x="580" y="210"/>
+      <circ-port dir="out" pin="1010,690" x="580" y="230"/>
     </appear>
     <comp lib="0" loc="(1010,320)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -114,11 +118,13 @@
       <a name="label" val="Write_Data"/>
       <a name="width" val="8"/>
     </comp>
+    <comp lib="0" loc="(370,1000)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="facing" val="north"/>
+      <a name="label" val="clk"/>
+    </comp>
     <comp lib="0" loc="(380,70)" name="Ground">
       <a name="width" val="8"/>
-    </comp>
-    <comp lib="0" loc="(390,990)" name="Clock">
-      <a name="appearance" val="NewPins"/>
     </comp>
     <comp lib="0" loc="(40,310)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -209,13 +215,14 @@
     <wire from="(360,840)" to="(430,840)"/>
     <wire from="(370,270)" to="(370,730)"/>
     <wire from="(370,730)" to="(420,730)"/>
+    <wire from="(370,990)" to="(370,1000)"/>
+    <wire from="(370,990)" to="(400,990)"/>
     <wire from="(380,260)" to="(380,600)"/>
     <wire from="(380,60)" to="(380,70)"/>
     <wire from="(380,60)" to="(420,60)"/>
     <wire from="(380,600)" to="(420,600)"/>
     <wire from="(390,250)" to="(390,470)"/>
     <wire from="(390,470)" to="(420,470)"/>
-    <wire from="(390,990)" to="(400,990)"/>
     <wire from="(40,300)" to="(40,310)"/>
     <wire from="(40,300)" to="(50,300)"/>
     <wire from="(400,230)" to="(400,350)"/>
