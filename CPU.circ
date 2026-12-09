@@ -20,11 +20,12 @@
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
   <lib desc="file#PC.circ" name="13"/>
-  <lib desc="file#ID_EXE_Reg.circ" name="14"/>
-  <lib desc="file#Control_Unit.circ" name="15"/>
-  <lib desc="file#IF.circ" name="16"/>
-  <lib desc="file#Reg_File.circ" name="17"/>
-  <lib desc="file#IF_ID_Reg.circ" name="18"/>
+  <lib desc="file#IF_ID_Reg.circ" name="14"/>
+  <lib desc="file#Reg_File.circ" name="15"/>
+  <lib desc="file#Control_Unit.circ" name="16"/>
+  <lib desc="file#IF.circ" name="17"/>
+  <lib desc="file#ID_EXE_Reg.circ" name="18"/>
+  <lib desc="file#MEM.circ" name="19"/>
   <main name="cpu"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -64,8 +65,72 @@
     <a name="circuit" val="cpu"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1090,270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MEM_to_Reg"/>
+    </comp>
+    <comp lib="0" loc="(1110,180)" name="Tunnel">
+      <a name="label" val="MEM_Write"/>
+    </comp>
     <comp lib="0" loc="(1110,60)" name="Tunnel">
       <a name="label" val="Stall"/>
+    </comp>
+    <comp lib="0" loc="(1120,140)" name="Tunnel">
+      <a name="label" val="ALUsrc"/>
+    </comp>
+    <comp lib="0" loc="(1150,260)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Reg_Write"/>
+    </comp>
+    <comp lib="0" loc="(1190,40)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Reg_Dst"/>
+    </comp>
+    <comp lib="0" loc="(1220,110)" name="Tunnel">
+      <a name="label" val="ALUOp0"/>
+    </comp>
+    <comp lib="0" loc="(1220,80)" name="Tunnel">
+      <a name="label" val="ALUOp1"/>
+    </comp>
+    <comp lib="0" loc="(1270,150)" name="Tunnel">
+      <a name="label" val="MEM_Read"/>
+    </comp>
+    <comp lib="0" loc="(1330,210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MEM_to_Reg"/>
+    </comp>
+    <comp lib="0" loc="(1330,250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MEM_Read"/>
+    </comp>
+    <comp lib="0" loc="(1330,280)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MEM_Write"/>
+    </comp>
+    <comp lib="0" loc="(1340,320)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="Reg_Dst"/>
+    </comp>
+    <comp lib="0" loc="(1340,350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALUOp1"/>
+    </comp>
+    <comp lib="0" loc="(1380,380)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALUOp0"/>
+    </comp>
+    <comp lib="0" loc="(1440,220)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Reg_Write"/>
+    </comp>
+    <comp lib="0" loc="(1440,410)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ALUsrc"/>
+    </comp>
+    <comp lib="0" loc="(1480,440)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="funct"/>
+      <a name="width" val="3"/>
     </comp>
     <comp lib="0" loc="(360,610)" name="Clock">
       <a name="appearance" val="NewPins"/>
@@ -78,17 +143,105 @@
     <comp lib="0" loc="(80,420)" name="Pin">
       <a name="appearance" val="classic"/>
     </comp>
+    <comp lib="0" loc="(850,460)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="funct"/>
+      <a name="width" val="3"/>
+    </comp>
     <comp lib="0" loc="(930,610)" name="Bit Extender">
       <a name="in_width" val="6"/>
       <a name="out_width" val="8"/>
     </comp>
     <comp lib="13" loc="(300,350)" name="PC_8bit"/>
-    <comp lib="14" loc="(1720,280)" name="ID_EXE_Register"/>
-    <comp lib="15" loc="(1100,60)" name="Control_Unit"/>
-    <comp lib="16" loc="(600,350)" name="IF_stage"/>
-    <comp lib="17" loc="(1200,310)" name="Register_File"/>
-    <comp lib="18" loc="(850,410)" name="IF_ID_Register"/>
-    <wire from="(1100,60)" to="(1110,60)"/>
+    <comp lib="14" loc="(850,410)" name="IF_ID_Register"/>
+    <comp lib="15" loc="(1200,310)" name="Register_File"/>
+    <comp lib="16" loc="(1090,60)" name="Control_Unit"/>
+    <comp lib="17" loc="(600,350)" name="IF_stage"/>
+    <comp lib="18" loc="(1780,270)" name="ID_EXE_Register"/>
+    <comp lib="2" loc="(1910,480)" name="Multiplexer">
+      <a name="selloc" val="tr"/>
+      <a name="width" val="8"/>
+    </comp>
+    <wire from="(1090,100)" to="(1190,100)"/>
+    <wire from="(1090,120)" to="(1120,120)"/>
+    <wire from="(1090,140)" to="(1120,140)"/>
+    <wire from="(1090,160)" to="(1270,160)"/>
+    <wire from="(1090,180)" to="(1110,180)"/>
+    <wire from="(1090,200)" to="(1150,200)"/>
+    <wire from="(1090,220)" to="(1100,220)"/>
+    <wire from="(1090,270)" to="(1100,270)"/>
+    <wire from="(1090,500)" to="(1090,610)"/>
+    <wire from="(1090,500)" to="(1520,500)"/>
+    <wire from="(1090,60)" to="(1110,60)"/>
+    <wire from="(1090,80)" to="(1170,80)"/>
+    <wire from="(1100,220)" to="(1100,270)"/>
+    <wire from="(1120,110)" to="(1120,120)"/>
+    <wire from="(1120,110)" to="(1220,110)"/>
+    <wire from="(1150,200)" to="(1150,260)"/>
+    <wire from="(1170,60)" to="(1170,80)"/>
+    <wire from="(1170,60)" to="(1190,60)"/>
+    <wire from="(1190,40)" to="(1190,60)"/>
+    <wire from="(1190,80)" to="(1190,100)"/>
+    <wire from="(1190,80)" to="(1220,80)"/>
+    <wire from="(1200,310)" to="(1220,310)"/>
+    <wire from="(1200,330)" to="(1200,480)"/>
+    <wire from="(1200,480)" to="(1520,480)"/>
+    <wire from="(1220,310)" to="(1220,460)"/>
+    <wire from="(1220,460)" to="(1520,460)"/>
+    <wire from="(1270,150)" to="(1270,160)"/>
+    <wire from="(1330,210)" to="(1330,230)"/>
+    <wire from="(1330,230)" to="(1420,230)"/>
+    <wire from="(1330,250)" to="(1410,250)"/>
+    <wire from="(1330,280)" to="(1400,280)"/>
+    <wire from="(1340,320)" to="(1380,320)"/>
+    <wire from="(1340,350)" to="(1390,350)"/>
+    <wire from="(1380,320)" to="(1380,340)"/>
+    <wire from="(1380,340)" to="(1420,340)"/>
+    <wire from="(1380,380)" to="(1390,380)"/>
+    <wire from="(1390,350)" to="(1390,360)"/>
+    <wire from="(1390,360)" to="(1400,360)"/>
+    <wire from="(1390,380)" to="(1390,390)"/>
+    <wire from="(1390,390)" to="(1450,390)"/>
+    <wire from="(1400,280)" to="(1400,320)"/>
+    <wire from="(1400,320)" to="(1430,320)"/>
+    <wire from="(1400,360)" to="(1400,380)"/>
+    <wire from="(1400,380)" to="(1520,380)"/>
+    <wire from="(1410,250)" to="(1410,310)"/>
+    <wire from="(1410,310)" to="(1440,310)"/>
+    <wire from="(1420,230)" to="(1420,300)"/>
+    <wire from="(1420,300)" to="(1520,300)"/>
+    <wire from="(1420,340)" to="(1420,360)"/>
+    <wire from="(1420,360)" to="(1500,360)"/>
+    <wire from="(1430,320)" to="(1430,340)"/>
+    <wire from="(1430,340)" to="(1520,340)"/>
+    <wire from="(1440,220)" to="(1440,270)"/>
+    <wire from="(1440,270)" to="(1520,270)"/>
+    <wire from="(1440,310)" to="(1440,320)"/>
+    <wire from="(1440,320)" to="(1520,320)"/>
+    <wire from="(1440,410)" to="(1450,410)"/>
+    <wire from="(1450,390)" to="(1450,400)"/>
+    <wire from="(1450,400)" to="(1520,400)"/>
+    <wire from="(1450,410)" to="(1450,420)"/>
+    <wire from="(1450,420)" to="(1520,420)"/>
+    <wire from="(1480,440)" to="(1520,440)"/>
+    <wire from="(1500,350)" to="(1500,360)"/>
+    <wire from="(1500,350)" to="(1520,350)"/>
+    <wire from="(1520,290)" to="(1520,300)"/>
+    <wire from="(1520,310)" to="(1520,320)"/>
+    <wire from="(1520,330)" to="(1520,340)"/>
+    <wire from="(1520,370)" to="(1520,380)"/>
+    <wire from="(1520,390)" to="(1520,400)"/>
+    <wire from="(1520,410)" to="(1520,420)"/>
+    <wire from="(1520,430)" to="(1520,440)"/>
+    <wire from="(1520,450)" to="(1520,460)"/>
+    <wire from="(1520,470)" to="(1520,480)"/>
+    <wire from="(1520,490)" to="(1520,500)"/>
+    <wire from="(1780,350)" to="(1890,350)"/>
+    <wire from="(1780,450)" to="(2000,450)"/>
+    <wire from="(1780,470)" to="(1880,470)"/>
+    <wire from="(1780,490)" to="(1880,490)"/>
+    <wire from="(1890,350)" to="(1890,460)"/>
+    <wire from="(1910,480)" to="(2000,480)"/>
     <wire from="(300,350)" to="(380,350)"/>
     <wire from="(360,570)" to="(360,610)"/>
     <wire from="(360,570)" to="(630,570)"/>
@@ -102,19 +255,25 @@
     <wire from="(630,450)" to="(630,570)"/>
     <wire from="(630,450)" to="(960,450)"/>
     <wire from="(630,570)" to="(630,580)"/>
-    <wire from="(630,580)" to="(1480,580)"/>
+    <wire from="(630,580)" to="(1520,580)"/>
     <wire from="(80,370)" to="(80,420)"/>
     <wire from="(850,330)" to="(860,330)"/>
     <wire from="(850,350)" to="(870,350)"/>
+    <wire from="(850,370)" to="(850,380)"/>
+    <wire from="(850,380)" to="(910,380)"/>
     <wire from="(850,390)" to="(880,390)"/>
+    <wire from="(850,410)" to="(850,460)"/>
     <wire from="(850,60)" to="(850,310)"/>
-    <wire from="(850,60)" to="(880,60)"/>
+    <wire from="(850,60)" to="(870,60)"/>
     <wire from="(860,310)" to="(860,330)"/>
     <wire from="(860,310)" to="(980,310)"/>
     <wire from="(870,330)" to="(870,350)"/>
     <wire from="(870,330)" to="(980,330)"/>
     <wire from="(880,390)" to="(880,610)"/>
     <wire from="(880,610)" to="(890,610)"/>
+    <wire from="(910,380)" to="(910,550)"/>
+    <wire from="(910,550)" to="(1520,550)"/>
+    <wire from="(930,610)" to="(1090,610)"/>
     <wire from="(960,420)" to="(960,450)"/>
     <wire from="(960,420)" to="(980,420)"/>
   </circuit>

@@ -59,108 +59,108 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="329"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="334">MEM_to_Re...</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="309"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="314">Reg_Write_WB</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="349"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="354">MEM_Read_MEM</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="369"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="374">MEM_Write...</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="389"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="394">Reg_Write...</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="409"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="414">ALUOp1_EXE</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="429"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="434">ALUOp0_EXE</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="468"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="474">funct_EXE</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="449"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="454">ALUsrc_EXE</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="488"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="494">Read_Data0</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="508"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="514">Read_Data1</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="528"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="534">immediate</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="609"/>
-      <polyline fill="none" points="421,606 428,610 421,614" stroke="#000000" stroke-width="2"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="433" y="614">clk</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="548"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="554">Rs</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="568"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="574">Rt</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="588"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="594">Rd</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="309"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="314">reg_Write_WB</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="329"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="334">mem_to_Re...</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="349"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="354">mem_Read_MEM</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="369"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="374">mem_Write...</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="389"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="394">reg_Write...</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="409"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="414">aLUOp1_EXE</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="429"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="434">aLUOp0_EXE</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="640" y="449"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="454">aLUOpsrc_EXE</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="468"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="474">Funct_EXE</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="488"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="494">Read_data0</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="508"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="514">Read_data1</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="528"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="534">Immediate</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="548"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="554">rs</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="568"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="574">rt</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="640" y="588"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="635" y="594">rd</text>
-      <rect fill="#ffffff" height="20" stroke="none" width="222" x="420" y="620"/>
-      <rect fill="none" height="341" stroke="#ffffff" stroke-width="2" width="221" x="420" y="300"/>
-      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="520" y="634">ID_EXE_Register</text>
-      <circ-anchor facing="east" x="650" y="310"/>
-      <circ-port dir="in" pin="180,330" x="410" y="390"/>
-      <circ-port dir="in" pin="200,350" x="410" y="410"/>
-      <circ-port dir="in" pin="200,370" x="410" y="430"/>
-      <circ-port dir="in" pin="200,390" x="410" y="450"/>
-      <circ-port dir="in" pin="310,670" x="410" y="570"/>
-      <circ-port dir="in" pin="320,630" x="410" y="550"/>
-      <circ-port dir="in" pin="320,710" x="410" y="590"/>
-      <circ-port dir="in" pin="330,250" x="410" y="330"/>
-      <circ-port dir="in" pin="330,320" x="410" y="370"/>
-      <circ-port dir="in" pin="330,560" x="410" y="530"/>
-      <circ-port dir="in" pin="340,290" x="410" y="350"/>
-      <circ-port dir="in" pin="340,380" x="410" y="470"/>
-      <circ-port dir="in" pin="350,420" x="410" y="490"/>
-      <circ-port dir="in" pin="350,480" x="410" y="510"/>
-      <circ-port dir="in" pin="380,250" x="410" y="310"/>
-      <circ-port dir="in" pin="440,580" x="410" y="610"/>
-      <circ-port dir="out" pin="570,250" x="650" y="310"/>
-      <circ-port dir="out" pin="650,640" x="650" y="550"/>
-      <circ-port dir="out" pin="650,670" x="650" y="570"/>
-      <circ-port dir="out" pin="650,700" x="650" y="590"/>
-      <circ-port dir="out" pin="670,430" x="650" y="490"/>
-      <circ-port dir="out" pin="670,500" x="650" y="510"/>
-      <circ-port dir="out" pin="670,580" x="650" y="530"/>
-      <circ-port dir="out" pin="790,420" x="650" y="470"/>
-      <circ-port dir="out" pin="800,350" x="650" y="410"/>
-      <circ-port dir="out" pin="800,370" x="650" y="430"/>
-      <circ-port dir="out" pin="800,390" x="650" y="450"/>
-      <circ-port dir="out" pin="810,330" x="650" y="390"/>
-      <circ-port dir="out" pin="820,310" x="650" y="370"/>
-      <circ-port dir="out" pin="830,280" x="650" y="350"/>
-      <circ-port dir="out" pin="840,250" x="650" y="330"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="89"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="94">MEM_to_Re...</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="69"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="74">Reg_Write_WB</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="109"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="114">MEM_Read_MEM</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="129"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="134">MEM_Write...</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="149"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="154">RegDst_EXE</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="169"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="174">ALUOp1_EXE</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="189"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="194">ALUOp0_EXE</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="228"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="234">funct_EXE</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="209"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="214">ALUsrc_EXE</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="248"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="254">Read_Data0</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="268"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="274">Read_Data1</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="288"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="294">immediate</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="379"/>
+      <polyline fill="none" points="61,376 68,380 61,384" stroke="#000000" stroke-width="2"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="73" y="384">clk</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="308"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="314">Rs</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="328"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="334">Rt</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="348"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="354">Rd</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="69"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="74">reg_Write_WB</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="89"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="94">mem_to_Re...</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="109"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="114">mem_Read_MEM</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="129"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="134">mem_Write...</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="149"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="154">regDst_EXE</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="169"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="174">aLUOp1_EXE</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="189"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="194">aLUOp0_EXE</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="300" y="209"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="214">aLUOpsrc_EXE</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="228"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="234">Funct_EXE</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="248"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="254">Read_data0</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="268"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="274">Read_data1</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="288"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="294">Immediate</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="308"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="314">rs</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="328"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="334">rt</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="300" y="348"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="295" y="354">rd</text>
+      <rect fill="#ffffff" height="20" stroke="none" width="237" x="61" y="401"/>
+      <rect fill="none" height="372" stroke="#ffffff" stroke-width="2" width="241" x="60" y="50"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="175" y="413">ID_EXE_Register</text>
+      <circ-anchor facing="east" x="310" y="70"/>
+      <circ-port dir="in" pin="180,330" x="50" y="150"/>
+      <circ-port dir="in" pin="200,350" x="50" y="170"/>
+      <circ-port dir="in" pin="200,370" x="50" y="190"/>
+      <circ-port dir="in" pin="200,390" x="50" y="210"/>
+      <circ-port dir="in" pin="310,670" x="50" y="330"/>
+      <circ-port dir="in" pin="320,630" x="50" y="310"/>
+      <circ-port dir="in" pin="320,710" x="50" y="350"/>
+      <circ-port dir="in" pin="330,250" x="50" y="90"/>
+      <circ-port dir="in" pin="330,320" x="50" y="130"/>
+      <circ-port dir="in" pin="330,560" x="50" y="290"/>
+      <circ-port dir="in" pin="340,290" x="50" y="110"/>
+      <circ-port dir="in" pin="340,380" x="50" y="230"/>
+      <circ-port dir="in" pin="350,420" x="50" y="250"/>
+      <circ-port dir="in" pin="350,480" x="50" y="270"/>
+      <circ-port dir="in" pin="380,250" x="50" y="70"/>
+      <circ-port dir="in" pin="440,580" x="50" y="380"/>
+      <circ-port dir="out" pin="570,250" x="310" y="70"/>
+      <circ-port dir="out" pin="650,640" x="310" y="310"/>
+      <circ-port dir="out" pin="650,670" x="310" y="330"/>
+      <circ-port dir="out" pin="650,700" x="310" y="350"/>
+      <circ-port dir="out" pin="670,430" x="310" y="250"/>
+      <circ-port dir="out" pin="670,500" x="310" y="270"/>
+      <circ-port dir="out" pin="670,580" x="310" y="290"/>
+      <circ-port dir="out" pin="790,420" x="310" y="230"/>
+      <circ-port dir="out" pin="800,350" x="310" y="170"/>
+      <circ-port dir="out" pin="800,370" x="310" y="190"/>
+      <circ-port dir="out" pin="800,390" x="310" y="210"/>
+      <circ-port dir="out" pin="810,330" x="310" y="150"/>
+      <circ-port dir="out" pin="820,310" x="310" y="130"/>
+      <circ-port dir="out" pin="830,280" x="310" y="110"/>
+      <circ-port dir="out" pin="840,250" x="310" y="90"/>
     </appear>
     <comp lib="0" loc="(180,330)" name="Pin">
       <a name="appearance" val="classic"/>
-      <a name="label" val="Reg_Write_EXE"/>
+      <a name="label" val="RegDst_EXE"/>
     </comp>
     <comp lib="0" loc="(200,350)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -395,7 +395,7 @@
     <comp lib="0" loc="(810,330)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
-      <a name="label" val="reg_Write_EXE"/>
+      <a name="label" val="regDst_EXE"/>
       <a name="type" val="output"/>
     </comp>
     <comp lib="0" loc="(820,310)" name="Pin">
