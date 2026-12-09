@@ -308,12 +308,14 @@
     <comp lib="0" loc="(860,310)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
+      <a name="label" val="Forward_B"/>
       <a name="type" val="output"/>
       <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(860,660)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
+      <a name="label" val="Forward_A"/>
       <a name="type" val="output"/>
       <a name="width" val="8"/>
     </comp>
@@ -394,12 +396,12 @@
     <comp lib="3" loc="(320,920)" name="Comparator">
       <a name="width" val="3"/>
     </comp>
-    <comp lib="9" loc="(843,255)" name="Text">
+    <comp lib="9" loc="(840,255)" name="Text">
       <a name="color" val="#cf2400"/>
       <a name="font" val="SansSerif bold 23"/>
       <a name="text" val="Forwarding Unit B"/>
     </comp>
-    <comp lib="9" loc="(872,615)" name="Text">
+    <comp lib="9" loc="(870,615)" name="Text">
       <a name="color" val="#cf0100"/>
       <a name="font" val="SansSerif bold 23"/>
       <a name="text" val="Forwarding Unit A"/>
