@@ -23,14 +23,14 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#MEM.circ" name="13"/>
-  <lib desc="file#PC.circ" name="14"/>
-  <lib desc="file#ID_EXE_Reg.circ" name="15"/>
-  <lib desc="file#Reg_File.circ" name="16"/>
-  <lib desc="file#Control_Unit.circ" name="17"/>
-  <lib desc="file#IF.circ" name="18"/>
-  <lib desc="file#IF_ID_Reg.circ" name="19"/>
-  <lib desc="file#Forwarding_Unit.circ" name="20"/>
+  <lib desc="file#IF.circ" name="13"/>
+  <lib desc="file#MEM.circ" name="14"/>
+  <lib desc="file#PC.circ" name="15"/>
+  <lib desc="file#Forwarding_Unit.circ" name="16"/>
+  <lib desc="file#IF_ID_Reg.circ" name="17"/>
+  <lib desc="file#ID_EXE_Reg.circ" name="18"/>
+  <lib desc="file#Reg_File.circ" name="19"/>
+  <lib desc="file#Control_Unit.circ" name="20"/>
   <main name="cpu"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -179,17 +179,17 @@
       <a name="in_width" val="6"/>
       <a name="out_width" val="8"/>
     </comp>
-    <comp lib="14" loc="(300,350)" name="PC_8bit"/>
-    <comp lib="15" loc="(1780,270)" name="ID_EXE_Register"/>
-    <comp lib="16" loc="(1200,310)" name="Register_File"/>
-    <comp lib="17" loc="(1090,60)" name="Control_Unit"/>
-    <comp lib="18" loc="(600,350)" name="IF_stage"/>
-    <comp lib="19" loc="(850,410)" name="IF_ID_Register"/>
+    <comp lib="13" loc="(600,350)" name="IF_stage"/>
+    <comp lib="15" loc="(300,350)" name="PC_8bit"/>
+    <comp lib="16" loc="(2130,720)" name="main"/>
+    <comp lib="17" loc="(850,410)" name="IF_ID_Register"/>
+    <comp lib="18" loc="(1780,270)" name="ID_EXE_Register"/>
+    <comp lib="19" loc="(1200,310)" name="Register_File"/>
     <comp lib="2" loc="(2020,460)" name="Multiplexer">
       <a name="selloc" val="tr"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="20" loc="(2130,720)" name="main"/>
+    <comp lib="20" loc="(1090,60)" name="Control_Unit"/>
     <wire from="(1090,100)" to="(1190,100)"/>
     <wire from="(1090,120)" to="(1120,120)"/>
     <wire from="(1090,140)" to="(1120,140)"/>
