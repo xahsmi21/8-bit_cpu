@@ -19,7 +19,7 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <main name="main"/>
+  <main name="EXE_MEM_Reg"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
     <a name="simlimit" val="1000"/>
@@ -27,24 +27,14 @@
   </options>
   <mappings/>
   <toolbar/>
-  <circuit name="main">
+  <circuit name="EXE_MEM_Reg">
     <a name="appearance" val="logisim_evolution"/>
-    <a name="circuit" val="main"/>
+    <a name="circuit" val="EXE_MEM_Reg"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <comp lib="0" loc="(1210,470)" name="Tunnel">
       <a name="facing" val="east"/>
       <a name="label" val="ALUresult"/>
-      <a name="width" val="8"/>
-    </comp>
-    <comp lib="0" loc="(1210,470)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="ALUresult"/>
-      <a name="width" val="8"/>
-    </comp>
-    <comp lib="0" loc="(1230,660)" name="Tunnel">
-      <a name="facing" val="east"/>
-      <a name="label" val="WriteData"/>
       <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(1230,660)" name="Tunnel">
@@ -178,14 +168,6 @@
     <comp lib="0" loc="(290,530)" name="Tunnel">
       <a name="label" val="memRead"/>
     </comp>
-    <comp lib="0" loc="(290,710)" name="Tunnel">
-      <a name="label" val="ALUresult"/>
-      <a name="width" val="8"/>
-    </comp>
-    <comp lib="0" loc="(290,710)" name="Tunnel">
-      <a name="label" val="ALUresult"/>
-      <a name="width" val="8"/>
-    </comp>
     <comp lib="0" loc="(290,760)" name="Tunnel">
       <a name="label" val="WriteData"/>
       <a name="width" val="8"/>
@@ -196,6 +178,10 @@
     </comp>
     <comp lib="0" loc="(300,580)" name="Tunnel">
       <a name="label" val="memWrite"/>
+    </comp>
+    <comp lib="0" loc="(300,710)" name="Tunnel">
+      <a name="label" val="ALUresult"/>
+      <a name="width" val="8"/>
     </comp>
     <comp lib="0" loc="(810,270)" name="Tunnel">
       <a name="facing" val="east"/>
@@ -280,7 +266,7 @@
       <a name="appearance" val="logisim_evolution"/>
       <a name="width" val="1"/>
     </comp>
-    <comp lib="9" loc="(158,492)" name="Text">
+    <comp lib="9" loc="(155,490)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="text" val="Memory control"/>
     </comp>
@@ -288,11 +274,11 @@
       <a name="color" val="#ffffff"/>
       <a name="text" val="Datapath &amp; Destination Reg"/>
     </comp>
-    <comp lib="9" loc="(186,282)" name="Text">
+    <comp lib="9" loc="(185,280)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="text" val="Write back control"/>
     </comp>
-    <comp lib="9" loc="(259,133)" name="Text">
+    <comp lib="9" loc="(255,130)" name="Text">
       <a name="color" val="#ffffff"/>
       <a name="text" val="Cricut control"/>
     </comp>
@@ -330,7 +316,7 @@
     <wire from="(250,380)" to="(290,380)"/>
     <wire from="(250,530)" to="(290,530)"/>
     <wire from="(250,580)" to="(300,580)"/>
-    <wire from="(250,710)" to="(290,710)"/>
+    <wire from="(250,710)" to="(300,710)"/>
     <wire from="(250,760)" to="(290,760)"/>
     <wire from="(250,810)" to="(290,810)"/>
     <wire from="(810,270)" to="(870,270)"/>
