@@ -19,8 +19,6 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#PC\MEM1.circ" name="13"/>
-  <lib desc="file#PC\Full_Adder.circ" name="14"/>
   <main name="WB"/>
   <options>
     <a name="gateUndefined" val="ignore"/>

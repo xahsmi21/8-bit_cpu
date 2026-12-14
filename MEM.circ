@@ -19,8 +19,6 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#ALUEX.circ" name="13"/>
-  <lib desc="file#Control_Unit.circ" name="14"/>
   <main name="memory"/>
   <options>
     <a name="gateUndefined" val="ignore"/>

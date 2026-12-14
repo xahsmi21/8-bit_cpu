@@ -19,7 +19,6 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#PC.circ" name="13"/>
   <main name="IF_stage"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -81,7 +80,7 @@
       <a name="label" val="instruction_memory"/>
       <a name="labelvisible" val="true"/>
     </comp>
-    <comp lib="9" loc="(616,148)" name="Text">
+    <comp lib="9" loc="(615,145)" name="Text">
       <a name="color" val="#fffbfc"/>
       <a name="text" val="Pc Input"/>
     </comp>
