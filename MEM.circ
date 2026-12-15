@@ -54,10 +54,35 @@
     <tool name="Register"/>
   </toolbar>
   <circuit name="memory">
-    <a name="appearance" val="logisim_evolution"/>
+    <a name="appearance" val="custom"/>
     <a name="circuit" val="memory"/>
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
+    <appear>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="59"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="64">MemWrite</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="78"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="84">address</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="99"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="104">MemRead</text>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="50" y="139"/>
+      <polyline fill="none" points="61,136 68,140 61,144" stroke="#000000" stroke-width="2"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="73" y="144">clk</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="50" y="118"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="124">Write_Data</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="260" y="58"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="255" y="64">ReadData</text>
+      <rect fill="#ffffff" height="20" stroke="none" width="200" x="60" y="150"/>
+      <rect fill="none" height="120" stroke="#ffffff" stroke-width="2" width="200" x="60" y="50"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="164">memory</text>
+      <circ-anchor facing="east" x="270" y="60"/>
+      <circ-port dir="in" pin="220,120" x="50" y="60"/>
+      <circ-port dir="in" pin="220,260" x="50" y="100"/>
+      <circ-port dir="in" pin="790,200" x="50" y="80"/>
+      <circ-port dir="in" pin="790,260" x="50" y="140"/>
+      <circ-port dir="in" pin="800,280" x="50" y="120"/>
+      <circ-port dir="out" pin="1130,280" x="270" y="60"/>
+    </appear>
     <comp lib="0" loc="(1130,280)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="west"/>
@@ -79,9 +104,9 @@
       <a name="label" val="address"/>
       <a name="width" val="8"/>
     </comp>
-    <comp lib="0" loc="(790,260)" name="Clock">
-      <a name="appearance" val="NewPins"/>
-      <a name="label" val="CL"/>
+    <comp lib="0" loc="(790,260)" name="Pin">
+      <a name="appearance" val="classic"/>
+      <a name="label" val="clk"/>
     </comp>
     <comp lib="0" loc="(800,280)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -94,6 +119,7 @@
     <comp lib="2" loc="(410,250)" name="Multiplexer"/>
     <comp lib="5" loc="(830,190)" name="RAM">
       <a name="appearance" val="logisim_evolution"/>
+      <a name="asyncread" val="true"/>
     </comp>
     <wire from="(1070,280)" to="(1130,280)"/>
     <wire from="(180,180)" to="(200,180)"/>
