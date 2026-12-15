@@ -289,19 +289,19 @@
       <a name="fanout" val="3"/>
       <a name="incoming" val="3"/>
     </comp>
-    <comp lib="0" loc="(590,450)" name="Splitter">
+    <comp lib="0" loc="(590,440)" name="Splitter">
       <a name="appear" val="center"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="8"/>
       <a name="incoming" val="8"/>
     </comp>
-    <comp lib="0" loc="(590,530)" name="Splitter">
+    <comp lib="0" loc="(590,520)" name="Splitter">
       <a name="appear" val="center"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="8"/>
       <a name="incoming" val="8"/>
     </comp>
-    <comp lib="0" loc="(590,610)" name="Splitter">
+    <comp lib="0" loc="(590,600)" name="Splitter">
       <a name="appear" val="center"/>
       <a name="facing" val="west"/>
       <a name="fanout" val="8"/>
@@ -509,9 +509,11 @@
     <wire from="(590,280)" to="(590,310)"/>
     <wire from="(590,280)" to="(830,280)"/>
     <wire from="(590,380)" to="(760,380)"/>
+    <wire from="(590,440)" to="(590,450)"/>
     <wire from="(590,450)" to="(670,450)"/>
+    <wire from="(590,520)" to="(590,530)"/>
     <wire from="(590,530)" to="(670,530)"/>
-    <wire from="(590,610)" to="(670,610)"/>
+    <wire from="(590,600)" to="(670,600)"/>
     <wire from="(590,650)" to="(610,650)"/>
     <wire from="(590,680)" to="(640,680)"/>
     <wire from="(590,710)" to="(640,710)"/>
@@ -525,7 +527,7 @@
     <wire from="(640,700)" to="(650,700)"/>
     <wire from="(670,430)" to="(670,450)"/>
     <wire from="(670,500)" to="(670,530)"/>
-    <wire from="(670,580)" to="(670,610)"/>
+    <wire from="(670,580)" to="(670,600)"/>
     <wire from="(760,380)" to="(760,420)"/>
     <wire from="(760,420)" to="(790,420)"/>
     <wire from="(780,360)" to="(780,390)"/>

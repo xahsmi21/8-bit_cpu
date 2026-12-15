@@ -59,35 +59,35 @@
     <a name="circuitnamedboxfixedsize" val="true"/>
     <a name="simulationFrequency" val="1.0"/>
     <appear>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="298"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="304">instruction</text>
-      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="319"/>
-      <polyline fill="none" points="421,316 428,320 421,324" stroke="#000000" stroke-width="2"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="433" y="324">clk</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="358"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="364">funct</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="338"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="344">immediate</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="278"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="284">Rs</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="298"/>
       <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="304">Rt</text>
-      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="318"/>
-      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="324">Rd</text>
       <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="258"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="324">Rd</text>
       <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="264">opcode</text>
       <rect fill="#ffffff" height="20" stroke="none" width="200" x="420" y="370"/>
+      <rect fill="#ffffff" height="3" stroke="none" width="10" x="410" y="319"/>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="358"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="284">Rs</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="298"/>
+      <polyline fill="none" points="421,316 428,320 421,324" stroke="#000000" stroke-width="2"/>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="338"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="425" y="304">instruction</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="start" x="433" y="324">clk</text>
       <rect fill="none" height="140" stroke="#ffffff" stroke-width="2" width="200" x="420" y="250"/>
       <text dominant-baseline="alphabetic" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="520" y="384">IF_ID_Register</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="278"/>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="410" y="298"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="344">immediate</text>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="12" text-anchor="end" x="615" y="364">funct</text>
+      <rect fill="#ffffff" height="4" stroke="none" width="10" x="620" y="318"/>
       <circ-anchor facing="east" x="630" y="360"/>
       <circ-port dir="in" pin="180,190" x="410" y="300"/>
       <circ-port dir="in" pin="200,340" x="410" y="320"/>
       <circ-port dir="out" pin="370,130" x="630" y="360"/>
       <circ-port dir="out" pin="370,400" x="630" y="260"/>
       <circ-port dir="out" pin="500,130" x="630" y="340"/>
-      <circ-port dir="out" pin="630,130" x="630" y="280"/>
+      <circ-port dir="out" pin="630,130" x="630" y="320"/>
       <circ-port dir="out" pin="710,130" x="630" y="300"/>
-      <circ-port dir="out" pin="810,130" x="630" y="320"/>
+      <circ-port dir="out" pin="810,130" x="630" y="280"/>
     </appear>
     <comp lib="0" loc="(180,190)" name="Pin">
       <a name="appearance" val="classic"/>
@@ -151,7 +151,7 @@
     <comp lib="0" loc="(630,130)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="south"/>
-      <a name="label" val="Rs"/>
+      <a name="label" val="Rd"/>
       <a name="type" val="output"/>
       <a name="width" val="3"/>
     </comp>
@@ -181,7 +181,7 @@
     <comp lib="0" loc="(810,130)" name="Pin">
       <a name="appearance" val="classic"/>
       <a name="facing" val="south"/>
-      <a name="label" val="Rd"/>
+      <a name="label" val="Rs"/>
       <a name="type" val="output"/>
       <a name="width" val="3"/>
     </comp>
