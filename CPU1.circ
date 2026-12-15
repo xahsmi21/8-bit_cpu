@@ -23,18 +23,18 @@
   <lib desc="#BFH-Praktika" name="10"/>
   <lib desc="#Input/Output-Extra" name="11"/>
   <lib desc="#Soc" name="12"/>
-  <lib desc="file#EXE_MEM_Register.circ" name="13"/>
-  <lib desc="file#MEM_WB.circ" name="14"/>
-  <lib desc="file#IF.circ" name="15"/>
-  <lib desc="file#ALUEXupdate2.circ" name="16"/>
-  <lib desc="file#IF_ID_Reg.circ" name="17"/>
-  <lib desc="file#Reg_File.circ" name="18"/>
-  <lib desc="file#Forwarding_Unit 2.circ" name="19"/>
-  <lib desc="file#MEM.circ" name="20"/>
-  <lib desc="file#Control_Unit.circ" name="21"/>
-  <lib desc="file#WB.circ" name="22"/>
-  <lib desc="file#PC.circ" name="23"/>
-  <lib desc="file#ID_EXE_Reg.circ" name="24"/>
+  <lib desc="file#ALUEXupdate2.circ" name="13"/>
+  <lib desc="file#ID_EXE_Reg.circ" name="14"/>
+  <lib desc="file#MEM.circ" name="15"/>
+  <lib desc="file#Forwarding_Unit 2.circ" name="16"/>
+  <lib desc="file#WB.circ" name="17"/>
+  <lib desc="file#IF_ID_Reg.circ" name="18"/>
+  <lib desc="file#EXE_MEM_Register.circ" name="19"/>
+  <lib desc="file#IF.circ" name="20"/>
+  <lib desc="file#Reg_File.circ" name="21"/>
+  <lib desc="file#MEM_WB.circ" name="22"/>
+  <lib desc="file#Control_Unit.circ" name="23"/>
+  <lib desc="file#PC.circ" name="24"/>
   <main name="cpu"/>
   <options>
     <a name="gateUndefined" val="ignore"/>
@@ -262,13 +262,13 @@
     <comp lib="1" loc="(350,720)" name="AND Gate">
       <a name="size" val="70"/>
     </comp>
-    <comp lib="13" loc="(2730,320)" name="EXE_MEM_Register"/>
-    <comp lib="14" loc="(3410,180)" name="MEM_WB_Register"/>
-    <comp lib="15" loc="(600,350)" name="IF_stage"/>
-    <comp lib="16" loc="(2370,440)" name="ALU"/>
-    <comp lib="17" loc="(850,410)" name="IF_ID_Register"/>
-    <comp lib="18" loc="(1200,310)" name="Register_File"/>
-    <comp lib="19" loc="(2130,720)" name="Forwarding_unit"/>
+    <comp lib="13" loc="(2370,440)" name="ALU"/>
+    <comp lib="14" loc="(1780,270)" name="ID_EXE_Register"/>
+    <comp lib="15" loc="(3120,360)" name="memory"/>
+    <comp lib="16" loc="(2130,720)" name="Forwarding_unit"/>
+    <comp lib="17" loc="(3800,180)" name="WB"/>
+    <comp lib="18" loc="(850,410)" name="IF_ID_Register"/>
+    <comp lib="19" loc="(2730,320)" name="EXE_MEM_Register"/>
     <comp lib="2" loc="(1990,460)" name="Multiplexer">
       <a name="selloc" val="tr"/>
       <a name="width" val="8"/>
@@ -280,11 +280,11 @@
     <comp lib="2" loc="(2930,530)" name="Multiplexer">
       <a name="width" val="8"/>
     </comp>
-    <comp lib="20" loc="(3120,360)" name="memory"/>
-    <comp lib="21" loc="(1090,60)" name="Control_Unit"/>
-    <comp lib="22" loc="(3800,180)" name="WB"/>
-    <comp lib="23" loc="(300,350)" name="PC_8bit"/>
-    <comp lib="24" loc="(1780,270)" name="ID_EXE_Register"/>
+    <comp lib="20" loc="(600,350)" name="IF_stage"/>
+    <comp lib="21" loc="(1200,310)" name="Register_File"/>
+    <comp lib="22" loc="(3410,180)" name="MEM_WB_Register"/>
+    <comp lib="23" loc="(1090,60)" name="Control_Unit"/>
+    <comp lib="24" loc="(300,350)" name="PC_8bit"/>
     <comp lib="5" loc="(60,760)" name="Counter">
       <a name="appearance" val="logisim_evolution"/>
       <a name="max" val="0x5"/>
